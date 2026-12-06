@@ -1,7 +1,7 @@
 [package]
 name = "MainMenuCleanup" # The Thunderstore package name. This should usually match your mod name (no spaces).
 namespace = "forso4237" # The Thunderstore team that owns the package. Create this team on Thunderstore first.
-description = "Cleans up the main menu: removes the event sidebar, Store, Monkey Knowledge, Monkeys button and the TV, moves Mods into Knowledge's spot, evenly spaces the rest and moves the Trophy Store up. All toggleable in Mod Settings." # Short description shown on Thunderstore package listings. Max 256 characters
+description = "Clean up the BTD6 main menu: press Edit Menu, then click anything to remove it, like the event sidebar, Store, Monkey Knowledge or the TV. The buttons that are left get spaced out evenly." # Short description shown on Thunderstore package listings. Max 256 characters
 websiteUrl = "https://github.com/forso4237/MainMenuCleanup" # Optional project URL shown on Thunderstore. Your GitHub repository is a good default.
 
 # Thunderstore package dependencies use the format Namespace-PackageName = "version".

@@ -14,56 +14,46 @@ namespace MainMenuCleanup;
 
 public class MainMenuCleanup : BloonsTD6Mod
 {
-    public static readonly ModSettingBool HideRightSidebar = new(true)
+    public static readonly ModSettingBool ShowEditButton = new(true)
     {
-        displayName = "Hide Right Sidebar",
-        description = "Removes the event sidebar on the right of the main menu (Races, Odyssey, Boss, Contested Territory, collection events...).",
-        icon = VanillaSprites.OdysseyEventBtn,
-        onValueChanged = _ => MenuCleaner.Refresh()
-    };
-
-    public static readonly ModSettingBool HideShop = new(true)
-    {
-        displayName = "Hide Shop",
-        description = "Removes the Store button from the main menu.",
-        icon = VanillaSprites.StoreBtn,
-        onValueChanged = _ => MenuCleaner.Refresh()
-    };
-
-    public static readonly ModSettingBool HideMonkeyKnowledge = new(true)
-    {
-        displayName = "Hide Monkey Knowledge",
-        description = "Removes the Monkey Knowledge button from the bottom of the main menu.",
-        icon = VanillaSprites.HomeMonkeyKnowledgeBtn,
-        onValueChanged = _ => MenuCleaner.Refresh()
-    };
-
-    public static readonly ModSettingBool HideMonkeys = new(true)
-    {
-        displayName = "Hide Monkeys",
-        description = "Removes the Monkeys button from the bottom of the main menu.",
-        icon = VanillaSprites.MonkeysBtn,
-        onValueChanged = _ => MenuCleaner.Refresh()
-    };
-
-    public static readonly ModSettingBool HideTv = new(true)
-    {
-        displayName = "Hide TV",
-        description = "Removes the animated series TV from the 3D main menu world.",
-        onValueChanged = _ => MenuCleaner.Refresh()
+        displayName = "Show Edit Menu Button",
+        description = "Shows the Edit Menu button above Mods. Click it, then click anything on the main menu to remove it (or click a faded one to bring it back). Turn this off once your menu is how you like it.",
+        icon = VanillaSprites.MapEditorBtn
     };
 
     public static readonly ModSettingBool ReorganizeButtons = new(true)
     {
         displayName = "Reorganize Buttons",
-        description = "Moves Mods into Monkey Knowledge's old spot, spaces Heroes, Legends, Play, Play Social and Powers evenly before it, and moves the Trophy Store straight up into the Store's row while the Store is hidden.",
+        description = "Spaces the bottom buttons that are left evenly across the row (Mods takes Monkey Knowledge's spot when that's removed), and moves the Trophy Store up into the Store's row when the Store is removed.",
         icon = VanillaSprites.TrophyStoreBtn
+    };
+
+    public static readonly ModSettingBool KeepPlayCentered = new(true)
+    {
+        displayName = "Keep Play Centered",
+        description = "When the bottom buttons are reorganized, Play stays in the middle of the screen and the other buttons line up on either side of it, instead of the whole row being centered.",
+        icon = VanillaSprites.HomePlayBtn
+    };
+
+    public static readonly ModSettingBool DisableEasterEggs = new(false)
+    {
+        displayName = "Disable Easter Eggs",
+        description = "Stops the main menu world's little click reactions: things that just play an animation, sound or effect when you click them. Things that open something (daily chest, quests, TV, events) still work.",
+        icon = VanillaSprites.GooglyEyesIcon
+    };
+
+    public static readonly ModSettingButton ResetMainMenu = new(MenuCleaner.ShowAll)
+    {
+        displayName = "Reset Main Menu",
+        description = "Brings back everything this mod removed.",
+        buttonText = "Reset",
+        buttonSprite = VanillaSprites.RedBtnLong
     };
 
     public static readonly ModSettingButton LogMainMenuLayout = new(MenuCleaner.LogLayout)
     {
         displayName = "Log Main Menu Layout",
-        description = "Prints the main menu's UI objects to the MelonLoader console. Use it if something you wanted gone is still showing.",
+        description = "Writes what the mod sees of the main menu to UserData/MainMenuCleanup/layout.txt (it also does this once each time you start the game). Send that file if something won't remove or move properly.",
         buttonText = "Log"
     };
 
@@ -79,7 +69,7 @@ public class MainMenuCleanup : BloonsTD6Mod
         MenuCleaner.Refresh();
     }
 
-    // The game turns some of these back on by itself (store/SKU refreshes, unlock checks),
+    // The game turns some elements back on by itself (store/SKU refreshes, unlock checks),
     // so keep them off for as long as the main menu exists.
     public override void OnUpdate()
     {

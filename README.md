@@ -6,13 +6,15 @@
 Main Menu Cleanup
 </h1>
 
-### Strips the main menu down to what you actually use and lays the rest out cleanly.
+### Click anything on the main menu to get rid of it.
 
-* Removes the right sidebar of event icons (Races, Odyssey, Boss, Contested Territory, collection events)
-* Removes the Store, Monkey Knowledge and Monkeys buttons
-* Removes the animated series TV from the 3D menu world
-* Moves Mods into Monkey Knowledge's old spot and evenly spaces Heroes, Legends, Play, Play Social and Powers before it
-* Moves the Trophy Store straight up into the Store's old row
-* Everything is toggleable in the in-game Mod Settings
+* An **Edit Menu** button above Mods: click it, then click anything on the main menu to remove it
+* Removed things show faded while editing, so you can click them again to bring them back
+* Works on the 3D menu world too: the TV, the daily chest, quest monkeys and anything else you can click
+* Also the monkey money counter and your rank, which stay hidden only on the main menu
+* Optional setting to turn off the world's click easter eggs
+* The bottom buttons that are left close up around the middle, with Mods always last
+* Buttons on the left move up to fill the spots of removed ones
+* Starts with the event sidebar, Store, Monkey Knowledge, Monkeys and the TV removed; Reset brings it all back
 
 [![Requires BTD6 Mod Helper](https://raw.githubusercontent.com/gurrenm3/BTD-Mod-Helper/master/banner.png)](https://github.com/gurrenm3/BTD-Mod-Helper#readme)
