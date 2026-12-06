@@ -15,6 +15,6 @@ Main Menu Cleanup
 * Optional setting to turn off the world's click easter eggs
 * The bottom buttons that are left close up around the middle, with Mods always last
 * Buttons on the left move up to fill the spots of removed ones
-* Starts with the event sidebar, Store, Monkey Knowledge, Monkeys and the TV removed; Reset brings it all back
+* Starts with nothing removed; Reset brings everything back
 
 [![Requires BTD6 Mod Helper](https://raw.githubusercontent.com/gurrenm3/BTD-Mod-Helper/master/banner.png)](https://github.com/gurrenm3/BTD-Mod-Helper#readme)

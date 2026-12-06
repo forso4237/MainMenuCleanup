@@ -20,15 +20,8 @@ internal static class HiddenStore
     internal const string WorldPrefix = "#World/";
     internal const string UiPrefix = "#Ui/";
 
-    /// <summary>What's hidden before the player has edited anything.</summary>
-    private static readonly string[] Defaults =
-    [
-        EventPanelKey,
-        "Store",
-        "BottomButtonGroup/Knowledge",
-        "BottomButtonGroup/Monkeys",
-        TvKey
-    ];
+    /// <summary>What's hidden before the player has edited anything: nothing, so everyone picks their own.</summary>
+    private static readonly string[] Defaults = [];
 
     private static HashSet<string> keys;
 
